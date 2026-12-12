@@ -105,4 +105,4 @@ This repository is licensed under the [CC BY 4.0](https://creativecommons.org/li
 
 # Funding
 
-This research was supported by the National Science Centre, Poland (grant PRELUDIUM number 2021/41/N/NZ1/03473 to Natalia A. Szulc and grant SONATA-BIS number 2021/42/E/NZ1/00190 to Wojciech Pokrzywa).
+This research was supported by the National Science Centre, Poland (grant PRELUDIUM number 2021/41/N/NZ1/03473 to Natalia A. Szulc and grant SONATA BIS number 2021/42/E/NZ1/00190 to Wojciech Pokrzywa).
